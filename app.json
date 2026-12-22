@@ -1,25 +1,47 @@
 {
   "expo": {
-    "name": "WeatherApp",
-    "slug": "WeatherApp",
+    "name": "Stratus Weather",
+    "slug": "stratus-weather",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E1A2B",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.withoutminh.stratusweather",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Stratus uses your location to show hyper-local current weather, hourly rain forecasts, and nearby radar."
+      }
     },
     "android": {
+      "package": "com.withoutminh.stratusweather",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0E1A2B",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
       "predictiveBackGestureEnabled": false
     },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Stratus uses your location to show hyper-local current weather, hourly rain forecasts, and nearby radar."
+        }
+      ]
+    ],
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Stratus Weather",
+      "themeColor": "#0E1A2B",
+      "backgroundColor": "#0E1A2B"
     }
   }
 }
